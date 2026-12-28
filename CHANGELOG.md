@@ -1,5 +1,8 @@
 # Changelog
 
+## 4.5.1 (12/28/2026)
+* Introduces a new constant CIS_SDK_OPTION_AUTO_REPORT_ERRORS to turn off the default error reporting behavior of AVPlayer. Pass false with this constant in the createVideoAnalytics: API.
+
 ## 4.4.1 (09/17/2026)
 * Introduces the Time Behind Live feature (BETA): reporting of live latency (BETA) as a playback metric and an is-at-live-edge flag (BETA) through the existing `reportPlaybackMetric` API. (CWS 2.9)
 

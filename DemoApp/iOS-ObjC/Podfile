@@ -6,6 +6,6 @@ target 'SampleApp' do
    use_frameworks!
 
   # Pods for SampleApp
-pod 'ConvivaSDK','4.4.1'
+pod 'ConvivaSDK','4.5.1'
 
 end

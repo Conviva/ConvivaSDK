@@ -359,4 +359,14 @@ FOUNDATION_EXPORT NSString *const CIS_SDK_OPTION_EXTERNAL_STREAMURL_REPORTING;
 */
 FOUNDATION_EXPORT NSString *const CIS_SDK_OPTION_SHOULD_CONTINUE_ON_VIDEO_FAILURE;
 
+/**
+ Controls automatic error reporting from a Conviva player module.
+ Pass false to stop the module from reporting player errors on its own.
+ Missing, or true, keeps automatic reporting. This does not affect reportPlaybackError or reportPlaybackFailed,
+ and it does not change playback-state reporting or CIS_SDK_OPTION_SHOULD_CONTINUE_ON_VIDEO_FAILURE.
+ The value is taken from createVideoAnalytics: and stays for that video analytics object, including across setPlayer:.
+ Expected value: [NSNumber numberWithBool]
+*/
+FOUNDATION_EXPORT NSString *const CIS_SDK_OPTION_AUTO_REPORT_ERRORS;
+
 /*---------------------------------- END OF USER OPTIONS -----------------------------*/
