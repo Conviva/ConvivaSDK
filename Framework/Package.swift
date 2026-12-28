@@ -21,7 +21,7 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ConvivaSDK",
-            url: "https://github.com/Conviva/ConvivaSDK/raw/4.4.1/Framework/ConvivaSDK.xcframework.zip",
-            checksum: "6e0668619c403f88c1c26ecaf4e899a734a32f21bcd27868b5dcf623100baae6")
+            url: "https://github.com/Conviva/ConvivaSDK/raw/4.5.1/Framework/ConvivaSDK.xcframework.zip",
+            checksum: "94213715251f248158618767a81f956ca3ccf9bf68ef95f3bc1b115680117421")
     ]
 )

@@ -58,7 +58,7 @@
 		</data>
 		<key>Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>Headers/ConvivaSDK-visionOS-umbrella.h</key>
 		<data>
@@ -70,7 +70,7 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		+eCGOIM0SAOhrdBNane7Z6Oz9Y0=
+		12Yh9F0btuoPH3k1O8gCIYB8gVA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -242,7 +242,7 @@
 		</data>
 		<key>PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -530,11 +530,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>Headers/ConvivaSDK-visionOS-umbrella.h</key>
@@ -1025,11 +1025,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>PrivateHeaders/CISRunnableProtocol.h</key>

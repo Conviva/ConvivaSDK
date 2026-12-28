@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/ConvivaSDK.framework/ConvivaSDK</key>
 		<data>
-		YdnXPjh2t8KW7R7MyZwNHlWwwMA=
+		izRIz26WLvbL05U0vDmWrc2Jxik=
 		</data>
 		<key>ios-arm64/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
 		<data>
@@ -62,7 +62,7 @@
 		</data>
 		<key>ios-arm64/ConvivaSDK.framework/Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>ios-arm64/ConvivaSDK.framework/Headers/ConvivaSDK-iOS-umbrella.h</key>
 		<data>
@@ -74,7 +74,7 @@
 		</data>
 		<key>ios-arm64/ConvivaSDK.framework/Info.plist</key>
 		<data>
-		ecpmcjYqOmBlBRRTDVg+FSXgBUY=
+		mc9Q2jajLhHOadV5GQ/TOMO55I8=
 		</data>
 		<key>ios-arm64/ConvivaSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -250,7 +250,7 @@
 		</data>
 		<key>ios-arm64/ConvivaSDK.framework/PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>ios-arm64/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -390,7 +390,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/ConvivaSDK</key>
 		<data>
-		k24DXv1FtQvfeyiUsFqJDOLY/sw=
+		LOJdT3NeEOR8xfS14I6E6bWrJ9U=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Headers/CISAdAnalytics.h</key>
 		<data>
@@ -446,7 +446,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Headers/ConvivaSDK-iOS-umbrella.h</key>
 		<data>
@@ -626,7 +626,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -766,7 +766,7 @@
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Resources/Info.plist</key>
 		<data>
-		nKF7eXiRxIotoOe+hjC5YzPww6Y=
+		0jWi5ongDEIkZB+XdFhrFuIOciY=
 		</data>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
 		<data>
@@ -774,7 +774,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/ConvivaSDK</key>
 		<data>
-		FRdEEU2orM+fBsOkRG8Abs4pvqI=
+		VLgaHGwye1TP/C1hIW/TpmIMmGM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
 		<data>
@@ -830,7 +830,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/ConvivaSDK-iOS-umbrella.h</key>
 		<data>
@@ -842,7 +842,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Info.plist</key>
 		<data>
-		8BHfa9i4vEcHn6x4qmbOZ4zYGYc=
+		ppPDYuPIXwyGZje2i32TteSQv3U=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -1018,7 +1018,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -1158,7 +1158,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		VmiNO7KPZZwqsB/k0ytYKwn8KRI=
+		jksACVf8n0TiDZcJn+orW4TDl0k=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -1166,11 +1166,11 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		ti5bwp8RZ5y9ipkQVv/AaFgMUM0=
+		M7sf03jJgFm3X0qYaGaI35e7aGE=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		4Au58o9GZzYNR/KSbZRKdqPZE6E=
+		S3Y5i+zlOjtgrgHWzO8D1i3mYic=
 		</data>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeSignature</key>
 		<data>
@@ -1178,7 +1178,7 @@
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/ConvivaSDK</key>
 		<data>
-		/qitoCwgqb298TVwesd7JDSXzTk=
+		tmc8qeOze9i00KKHnsRCFwUaPWs=
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
 		<data>
@@ -1234,7 +1234,7 @@
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/Headers/ConvivaSDK-tvOS-umbrella.h</key>
 		<data>
@@ -1246,7 +1246,7 @@
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/Info.plist</key>
 		<data>
-		r/msQUIpv+TXan6l8txkoT7T6z8=
+		y92suKVFCqy+Ygo2RYVKU3p1xkU=
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -1422,7 +1422,7 @@
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>tvos-arm64/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -1562,7 +1562,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/ConvivaSDK</key>
 		<data>
-		4PXkMPVFkUTw6Z2xipVMGfylezo=
+		1Yn9j4K0BLyj343rZYsmd5I9ugA=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
 		<data>
@@ -1618,7 +1618,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/ConvivaSDK-tvOS-umbrella.h</key>
 		<data>
@@ -1630,7 +1630,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Info.plist</key>
 		<data>
-		uRfFqqO8nqpzNP2N4SxV+LQlGBU=
+		9kc1Dxkm5BZrs74k+oIFj+Y1WZc=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -1806,7 +1806,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -1946,7 +1946,7 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		wp7ca7+RDem+vyjj2BptUb1jkc4=
+		bkPglkuSjPG7tVTepZBBNoT7DdQ=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -1954,11 +1954,11 @@
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		hkJkLHvdYAn/9dbKchVA4kS5ry4=
+		IcC0g1Ta0CRTpBvg7jqYZvkdGto=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		6srgodUnIPQXsK37KJdcFZyGYr4=
+		PNd6bV4g9rzkYQ0HXM9QJOdGIlc=
 		</data>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeSignature</key>
 		<data>
@@ -1966,7 +1966,7 @@
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/ConvivaSDK</key>
 		<data>
-		AH6HG55KfsTiW5J/a0z91QIhg/M=
+		eYdyNMqGN83+vLZcAZ64woQh41g=
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
 		<data>
@@ -2022,7 +2022,7 @@
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/Headers/ConvivaSDK-visionOS-umbrella.h</key>
 		<data>
@@ -2034,7 +2034,7 @@
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/Info.plist</key>
 		<data>
-		F/RihFxHiUJjFddTjqKjyEG3NYc=
+		Kfn81KAsNUYn2Drrx84WQQkLyfc=
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -2210,7 +2210,7 @@
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>xros-arm64/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -2350,7 +2350,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/ConvivaSDK</key>
 		<data>
-		qPGfakPBy2C3T5jAWVjwU7ina2Q=
+		oUOvu3NYFtlorpQgG7Xvafid23I=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
 		<data>
@@ -2406,7 +2406,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CSSConstants.h</key>
 		<data>
-		YsWi61P1tXu6c7E2KNAZ2xle0K4=
+		IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/ConvivaSDK-visionOS-umbrella.h</key>
 		<data>
@@ -2418,7 +2418,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Info.plist</key>
 		<data>
-		+eCGOIM0SAOhrdBNane7Z6Oz9Y0=
+		12Yh9F0btuoPH3k1O8gCIYB8gVA=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Modules/module.modulemap</key>
 		<data>
@@ -2594,7 +2594,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISReachability.h</key>
 		<data>
-		81s0ywBXTHegJETIl4g5I0nnDIA=
+		R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
 		<data>
@@ -2734,7 +2734,7 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeDirectory</key>
 		<data>
-		aV554z01dTdHOcR40TOo7mrxVmc=
+		qg7VAuMe7cO8fmbn5eiaXkDGGQc=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements</key>
 		<data>
@@ -2742,11 +2742,11 @@
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements-1</key>
 		<data>
-		zKSONX+nfYyQHVZHibwGqWWJIso=
+		3hZONXnZSPEBSPQ9d8L/aQ9vmX4=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeResources</key>
 		<data>
-		dbRvj1IxUzEEzi2eb8RVnemb7C4=
+		aSENwtSew2RgAcZ2e5r1/1GVKAs=
 		</data>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeSignature</key>
 		<data>
@@ -2759,11 +2759,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YdnXPjh2t8KW7R7MyZwNHlWwwMA=
+			izRIz26WLvbL05U0vDmWrc2Jxik=
 			</data>
 			<key>hash2</key>
 			<data>
-			Qkzmf+YUqXs9QnkyyXX4dkO0gqCwAG5pGS8Jxv0tkSw=
+			fQo0/oYeOabxdnfEQe/orqOWpe2RFjuk4Bh3ZtIfVbA=
 			</data>
 		</dict>
 		<key>ios-arm64/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
@@ -2913,11 +2913,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>ios-arm64/ConvivaSDK.framework/Headers/ConvivaSDK-iOS-umbrella.h</key>
@@ -2946,11 +2946,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ecpmcjYqOmBlBRRTDVg+FSXgBUY=
+			mc9Q2jajLhHOadV5GQ/TOMO55I8=
 			</data>
 			<key>hash2</key>
 			<data>
-			da8JUr3vYUp7YULp8hOt3Rvj+dz7ov/whamDJItU5OI=
+			I5usSjqlfto/ZdH+AgEyr3HmQ1g45kMw8GPcZLum+K8=
 			</data>
 		</dict>
 		<key>ios-arm64/ConvivaSDK.framework/Modules/module.modulemap</key>
@@ -3430,11 +3430,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>ios-arm64/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
@@ -3840,11 +3840,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			k24DXv1FtQvfeyiUsFqJDOLY/sw=
+			LOJdT3NeEOR8xfS14I6E6bWrJ9U=
 			</data>
 			<key>hash2</key>
 			<data>
-			KLpvz6OnOAvq4157jeTAQz6XrVS5xWRhHV+O9asIOpM=
+			KbHAGEmm0/+MEMvArTOrrVakE5qDsPT549wxENHyI7E=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Headers/CISAdAnalytics.h</key>
@@ -3994,11 +3994,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Headers/ConvivaSDK-iOS-umbrella.h</key>
@@ -4489,11 +4489,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/PrivateHeaders/CISRunnableProtocol.h</key>
@@ -4874,11 +4874,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			nKF7eXiRxIotoOe+hjC5YzPww6Y=
+			0jWi5ongDEIkZB+XdFhrFuIOciY=
 			</data>
 			<key>hash2</key>
 			<data>
-			dE7RoHTNNDVyMmk3tC21UYQP0TP/CKA/9FJdIxnnRFg=
+			u6CZfiBrTIZhRPO89aMWCcjAepPy/A3+K5z7Vpe4yhA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-maccatalyst/ConvivaSDK.framework/Versions/A/Resources/PrivacyInfo.xcprivacy</key>
@@ -4901,11 +4901,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			FRdEEU2orM+fBsOkRG8Abs4pvqI=
+			VLgaHGwye1TP/C1hIW/TpmIMmGM=
 			</data>
 			<key>hash2</key>
 			<data>
-			cmrZgUmHnFyY5Vs2kLjlfGPtX75qpM3/HUVwHdieg0g=
+			qEET+UiQ6LGaMYqV5fzV1j/dGyy7zN5dH3S37CDAuEk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
@@ -5055,11 +5055,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/ConvivaSDK-iOS-umbrella.h</key>
@@ -5088,11 +5088,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			8BHfa9i4vEcHn6x4qmbOZ4zYGYc=
+			ppPDYuPIXwyGZje2i32TteSQv3U=
 			</data>
 			<key>hash2</key>
 			<data>
-			xQ3kqQOVtMrayGnP83Ht9OlJPVLcrRsoqsXkedJwfqU=
+			62U1z/6+JbVg+9igbNMJrlwAuQNJBn32GbF4Wg++0PQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/Modules/module.modulemap</key>
@@ -5572,11 +5572,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
@@ -5957,11 +5957,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			VmiNO7KPZZwqsB/k0ytYKwn8KRI=
+			jksACVf8n0TiDZcJn+orW4TDl0k=
 			</data>
 			<key>hash2</key>
 			<data>
-			6dRTCQODlZ1YpKKUmspNQJKMXXnucOZiK/fxXb6GpFg=
+			cKgcIvfiF8bykfoJo28qaumaw/U+Qlt2JzI9byvtDWE=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements</key>
@@ -5979,22 +5979,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ti5bwp8RZ5y9ipkQVv/AaFgMUM0=
+			M7sf03jJgFm3X0qYaGaI35e7aGE=
 			</data>
 			<key>hash2</key>
 			<data>
-			59608aSoNvRH9J6I8P9oOjpTDzNYrD1emrHXU03hQ40=
+			Sj9J85x+fmh/xaK9iE+BB/axRDS7dFkDLGvf17vyLZk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			4Au58o9GZzYNR/KSbZRKdqPZE6E=
+			S3Y5i+zlOjtgrgHWzO8D1i3mYic=
 			</data>
 			<key>hash2</key>
 			<data>
-			fFF2zOEvsh3hRrVWN3pXw1xnhknmkVSZAQP5WhEE3xk=
+			BDQcV4rNYvUcTKSe4HdueoXngKTVy8u4f6yWqSZWHjc=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeSignature</key>
@@ -6012,11 +6012,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			/qitoCwgqb298TVwesd7JDSXzTk=
+			tmc8qeOze9i00KKHnsRCFwUaPWs=
 			</data>
 			<key>hash2</key>
 			<data>
-			DerfasadrW66J2zksTOiJbZb67R4GQrYSwqePXmyePQ=
+			t7Kd4Rqqn5Qh0TfPrm8Tyk5XAwLQybEiAZX0i3C51ng=
 			</data>
 		</dict>
 		<key>tvos-arm64/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
@@ -6166,11 +6166,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>tvos-arm64/ConvivaSDK.framework/Headers/ConvivaSDK-tvOS-umbrella.h</key>
@@ -6199,11 +6199,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			r/msQUIpv+TXan6l8txkoT7T6z8=
+			y92suKVFCqy+Ygo2RYVKU3p1xkU=
 			</data>
 			<key>hash2</key>
 			<data>
-			spJMZEW5agowMcuQBlm6pGlexidAHVk9XWBPPOBGL3E=
+			e0Pl3ZTuIekO8q/dULLKh0x24wkGKRbEmbDLDdkiiyg=
 			</data>
 		</dict>
 		<key>tvos-arm64/ConvivaSDK.framework/Modules/module.modulemap</key>
@@ -6683,11 +6683,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>tvos-arm64/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
@@ -7068,11 +7068,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			4PXkMPVFkUTw6Z2xipVMGfylezo=
+			1Yn9j4K0BLyj343rZYsmd5I9ugA=
 			</data>
 			<key>hash2</key>
 			<data>
-			y1M3LJDOeIZhiVHxz5DDlXpuDc0YpiXRJPDNEzadjBA=
+			6/WH05evMOc2GRHUfPqed/s79LUlYC98hve3yArcuDk=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
@@ -7222,11 +7222,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/ConvivaSDK-tvOS-umbrella.h</key>
@@ -7255,11 +7255,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			uRfFqqO8nqpzNP2N4SxV+LQlGBU=
+			9kc1Dxkm5BZrs74k+oIFj+Y1WZc=
 			</data>
 			<key>hash2</key>
 			<data>
-			5wPeOVG56TUDC18qhXKgmBiG7OvqZg0jL/Kejj8xuHQ=
+			p4b427gu2smhwST34e1L3Yxjku6N7U7P5i9GngqutjY=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/Modules/module.modulemap</key>
@@ -7739,11 +7739,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
@@ -8124,11 +8124,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			wp7ca7+RDem+vyjj2BptUb1jkc4=
+			bkPglkuSjPG7tVTepZBBNoT7DdQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			N2732Z2UVni/jPLTI8gDdklk695OzLbO2ebJkrK3cdE=
+			yCaURfs/KLEHMKWnYDCu/c8hAkJIA4K5iPc+76ZiIhw=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements</key>
@@ -8146,22 +8146,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			hkJkLHvdYAn/9dbKchVA4kS5ry4=
+			IcC0g1Ta0CRTpBvg7jqYZvkdGto=
 			</data>
 			<key>hash2</key>
 			<data>
-			ubZPadwFho9UY9hIR45euPo+LBLqUbHIia8eYdrF1mA=
+			UiDn4uBBPeBB2LSfnyW94zRYi3++myokp8QEPdOFlA8=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6srgodUnIPQXsK37KJdcFZyGYr4=
+			PNd6bV4g9rzkYQ0HXM9QJOdGIlc=
 			</data>
 			<key>hash2</key>
 			<data>
-			+X0h25QK4INftQuPRmvZaRHKwpsbmyxHRZAM/3dSYns=
+			1fGG40HH/YATpl3zO7KW0U9ZwiithBJUlV2ez96GYlQ=
 			</data>
 		</dict>
 		<key>tvos-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeSignature</key>
@@ -8179,11 +8179,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			AH6HG55KfsTiW5J/a0z91QIhg/M=
+			eYdyNMqGN83+vLZcAZ64woQh41g=
 			</data>
 			<key>hash2</key>
 			<data>
-			qnIzH4Xb+AV4d5RKX/9zx1BScG1faftv4hDerOGI3V4=
+			zg9rQ8z+Te1cDr3+EvdK+5+yhiRkCd4N0qQHJZS5Gwk=
 			</data>
 		</dict>
 		<key>xros-arm64/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
@@ -8333,11 +8333,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>xros-arm64/ConvivaSDK.framework/Headers/ConvivaSDK-visionOS-umbrella.h</key>
@@ -8366,11 +8366,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			F/RihFxHiUJjFddTjqKjyEG3NYc=
+			Kfn81KAsNUYn2Drrx84WQQkLyfc=
 			</data>
 			<key>hash2</key>
 			<data>
-			ns4Ffv8KTiPpOIGKScgqD4EO6jTZxPAARGS7wm/ogfQ=
+			pyQ8hulE/lP76YS+HoA4n0wmY6BRQzBWIfKJ0SolvQc=
 			</data>
 		</dict>
 		<key>xros-arm64/ConvivaSDK.framework/Modules/module.modulemap</key>
@@ -8850,11 +8850,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>xros-arm64/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
@@ -9235,11 +9235,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			qPGfakPBy2C3T5jAWVjwU7ina2Q=
+			oUOvu3NYFtlorpQgG7Xvafid23I=
 			</data>
 			<key>hash2</key>
 			<data>
-			uDU285xO5A9cILZe3r0hqwDbT3UyoqfjFwvNWolZGzY=
+			DZEwZSmUcNSMBhzGF0rKdEYxz4Fe5KsFcjj6N/Fg/Qs=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/CISAdAnalytics.h</key>
@@ -9389,11 +9389,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			YsWi61P1tXu6c7E2KNAZ2xle0K4=
+			IrmckaJMxm8Kt+Xq8SKmsbTWs3I=
 			</data>
 			<key>hash2</key>
 			<data>
-			3wyYlhYRbacKcZoolP7AGnzSVYzfyzMaEsqD3QxsfRM=
+			QZaw1u6RL6O5gQUbvoo1G4wYGNaq6a7H5hsYuZn4cdA=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Headers/ConvivaSDK-visionOS-umbrella.h</key>
@@ -9422,11 +9422,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			+eCGOIM0SAOhrdBNane7Z6Oz9Y0=
+			12Yh9F0btuoPH3k1O8gCIYB8gVA=
 			</data>
 			<key>hash2</key>
 			<data>
-			zoAnA70njEFHincrYkSrcqFxBttjdrgateMCCC55Enw=
+			xVUhikrCjdrkRFsV2YIHKpKeD2IUvv8JPyV/q1SOuYw=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/Modules/module.modulemap</key>
@@ -9906,11 +9906,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			81s0ywBXTHegJETIl4g5I0nnDIA=
+			R4uqinOG0ZNAxK8Tc2EzFhRJwTc=
 			</data>
 			<key>hash2</key>
 			<data>
-			IjTO89ulSpyWygmmFq+h1m0MjVK1lrX857uqC0e+0r8=
+			ECLX3NndDsleMqrIvauig/4Yut8CXRz79hHr6DUBOnM=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/PrivateHeaders/CISRunnableProtocol.h</key>
@@ -10291,11 +10291,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			aV554z01dTdHOcR40TOo7mrxVmc=
+			qg7VAuMe7cO8fmbn5eiaXkDGGQc=
 			</data>
 			<key>hash2</key>
 			<data>
-			u94DcwIP3f6N/9woOT19mwSzSPGTbaXMAEfIJJTdMRA=
+			TBgh28ZNk2ckKG6w7Q11G0dd5sTlsW3pG33ZWXd+/u0=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeRequirements</key>
@@ -10313,22 +10313,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			zKSONX+nfYyQHVZHibwGqWWJIso=
+			3hZONXnZSPEBSPQ9d8L/aQ9vmX4=
 			</data>
 			<key>hash2</key>
 			<data>
-			tKIU5hCeTNLh6UqolWsJv8jU/SyT24Eh96XFH/zpxjY=
+			s/ZGZWe1r2YYYSFffMUllIBQuMf4GfkzQOEThr+CblA=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeResources</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			dbRvj1IxUzEEzi2eb8RVnemb7C4=
+			aSENwtSew2RgAcZ2e5r1/1GVKAs=
 			</data>
 			<key>hash2</key>
 			<data>
-			Tr1MigJUmrEjXB02ks02+EgvWNu+Ykbon49U/wesa0w=
+			MjppZ4i5tmtkkWHqil2kB21NnuaUI446E6CveqYpGxc=
 			</data>
 		</dict>
 		<key>xros-arm64_x86_64-simulator/ConvivaSDK.framework/_CodeSignature/CodeSignature</key>
